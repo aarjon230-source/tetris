@@ -1,0 +1,25 @@
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.game-container {
+  margin-top: 30px;
+}
+
+canvas {
+  background: #111827;
+  border: 3px solid #38bdf8;
+  box-shadow: 0 0 20px #38bdf8;
+}
+
+.info {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+canvas {
+  touch-action: none;
+}
